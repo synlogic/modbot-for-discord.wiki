@@ -43,7 +43,7 @@
              Usage: ?osu *<username>* *<standard/taiko/mania/fruit>*
              NOTE:  gamemode defaults to standard if none specified.
 
-### Admin Commands
+#### Admin Commands
 **NOT YET IMPLEMENTED**
 
 * **$p-ls**  Messages user with list of what permissions each role has.
