@@ -1,0 +1,1 @@
+# KohaiBot Possible Permissions
