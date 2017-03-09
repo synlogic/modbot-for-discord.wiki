@@ -1,8 +1,8 @@
 # Welcome to the kohaibot-for-discord wiki!
 
-### General Information
+## General Information
 
-### Commands
+## Commands
 
 #### Basic Commands
 
@@ -26,4 +26,4 @@
              Usage: ?osu *<username>* *<standard/taiko/mania/fruit>*
              NOTE:  gamemode defaults to standard if none specified.
 
-### Contact
+## Contact
