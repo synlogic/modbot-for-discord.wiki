@@ -1,7 +1,5 @@
 # Welcome to the kohaibot-for-discord wiki!
 
-## General Information
-
 ## Commands
 
 #### Basic Commands
@@ -27,3 +25,5 @@
              NOTE:  gamemode defaults to standard if none specified.
 
 ## Contact
+
+You can contact SynLogic at kohaibotfordiscord@gmail.com or join the discord server with https://discord.gg/Cc32dV5 for a quicker response.
