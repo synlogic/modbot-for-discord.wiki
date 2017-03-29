@@ -7,7 +7,8 @@
 As of right now permissions are purely role based.  For each role you can enable or disable a set of permissions that allow for certain commands.  In the future I hope to allow for each individual command to have it's own permission, but this will do for now.
 
 ## Permissions
-By default the commands are enabled/disabled as follows (True is enabled)
+
+By default the commands are enabled/disabled as follows (True is enabled)  
 Basic Commands = True  
 Music Commands = False  
 Stat Commands = True  
