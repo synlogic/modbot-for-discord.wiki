@@ -8,8 +8,8 @@ As of right now permissions are purely role based.  For each role you can enable
 
 ## Permissions
 By default the commands are enabled/disabled as follows (True is enabled)
-Basic Commands = True
-Music Commands = False
-Stat Commands = True
-Game Commands = True
+Basic Commands = True  
+Music Commands = False  
+Stat Commands = True  
+Game Commands = True  
 Admin Commands = False (Except the initial setup where @everyone has permissions)
