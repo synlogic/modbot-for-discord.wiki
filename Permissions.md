@@ -2,15 +2,19 @@
 
 ## Basic Information
 
-**Warning** At the start @everyone will have admin permissions, this is so you can enable admin permissions for whatever roles need it.  Be sure to remove the permission from the @everyone role.  If you mess up you can use the $p-g command to completely reset the perms file.
-
-As of right now permissions are purely role based.  For each role you can enable or disable a set of permissions that allow for certain commands.  In the future I hope to allow for each individual command to have it's own permission, but this will do for now.
-
+By default all roles have access to all types of commands other than administrative ones. All channels will be active by default as well, meaning the bot can be used in these channels.  For use of permission commands, look to the commands page on this wiki.  
+  
+  By default permissions are disabled for ease of use of the bot.  To get started use the "?togglePerms" command on your server, this will generate a config for you.  To see this config use the "?showConfig" command.
 ## Permissions
-
-By default the commands are enabled/disabled as follows (True is enabled)  
-Basic Commands = True  
-Music Commands = False  
-Stat Commands = True  
-Game Commands = True  
-Admin Commands = False (Except the initial setup where @everyone has permissions)
+The following are the current types of commands you can enable and disable.  It may be possible in the future for each command to be enabled or disabled on a role-by-role basis if needed.  
+  
+* Basic Commands  
+  Simple commands like ?ping or ?help
+* Music Commands  
+  Commands that have to do with music playing in the server.
+* Stat Commands  
+  Commands for statistics of games like Osu! and Overwatch.
+* Game Commands  
+  Commands that let you play games with others.
+* Admin Commands  
+  Administrative commands, such as those to change permissions.  By default only those with manage server permission will be able to use these.  use the ?addPerm command to add the permission to other roles.
