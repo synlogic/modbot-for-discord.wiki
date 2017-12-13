@@ -1,5 +1,7 @@
 # Welcome to the kohaibot-for-discord wiki!
 
+For usage of permissions on your server refer to the permission page on this wiki!
+
 ## Commands
 
 #### Basic Commands
