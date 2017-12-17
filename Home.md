@@ -10,6 +10,8 @@ For usage of permissions on your server refer to the permission page on this wik
 
 * **?help**      Sends a link to this page for help on commands.
 
+* **?nyaa**      Gives you a picture of a cat girl.  You're welcome.
+
 #### Music Commands
 
 * **?summon**     Summons the voice client to the channel.  
@@ -17,7 +19,7 @@ For usage of permissions on your server refer to the permission page on this wik
                   NOTE:  If no channel name specified it will try and join a voice channel with the same channel name 
                   as the text channel it was called from.
 
-* **?play**       Plays a song using youtube search or a link given. (Currently Not implemented)
+* **?play**       Plays a song using youtube search or a link if given. (Currently Not implemented)
 
 * **?moe**        Opens up a stream to listen.moe
 
@@ -27,7 +29,7 @@ For usage of permissions on your server refer to the permission page on this wik
 
 #### Game Commands
 
-None at the moment!
+* **?coinflip** A 50/50 chance at getting heads or tails.
 
 #### Statistics Commands
 
