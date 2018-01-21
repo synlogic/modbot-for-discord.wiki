@@ -1,6 +1,6 @@
 # Welcome to the kohaibot-for-discord wiki!
 
-For usage of permissions on your server refer to the permission page on this wiki!
+# FOR UPDATED COMMAND LISTING AND FURTHER DOCUMENTATION, HEAD OVER TO [SynLogic.moe/kohaibot.html](http://synlogic.moe/kohaibot.html)
 
 ## Commands
 
