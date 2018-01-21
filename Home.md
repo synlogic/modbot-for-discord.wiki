@@ -1,6 +1,6 @@
 # Welcome to the kohaibot-for-discord wiki!
 
-# FOR UPDATED COMMAND LISTING AND FURTHER DOCUMENTATION, HEAD OVER TO [SynLogic.moe/kohaibot.html](http://synlogic.moe/kohaibot.html)
+# FOR UPDATED COMMAND LISTING AND FURTHER DOCUMENTATION, HEAD OVER TO [kohaibot.synlogic.moe](http://kohaibot.synlogic.moe)
 
 ## Commands
 
