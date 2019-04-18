@@ -1,7 +1,5 @@
 # Welcome to the kohaibot-for-discord wiki!
 
-# FOR UPDATED COMMAND LISTING AND FURTHER DOCUMENTATION, HEAD OVER TO [kohaibot.synlogic.moe](http://kohaibot.synlogic.moe)
-
 ## Commands
 
 #### Basic Commands
@@ -9,8 +7,6 @@
 * **?ping**      A way to check for any lag between the bot and server.
 
 * **?help**      Sends a link to this page for help on commands.
-
-* **?nyaa**      Gives you a picture of a cat girl.  You're welcome.
 
 #### Music Commands
 
@@ -20,8 +16,6 @@
                   as the text channel it was called from.
 
 * **?play**       Plays a song using youtube search or a link if given. (Currently Not implemented)
-
-* **?moe**        Opens up a stream to listen.moe
 
 * **?stop**       Stops playing the current song.
 
@@ -48,7 +42,3 @@ None at the moment!
 * **?toggleChannel** Toggles whether or not the bot can be used in a specific channel.
 
 * **?togglePerms** Toggles whether or not perms are active in a given server.
-
-## Contact
-
-You can contact SynLogic at kohaibotfordiscord@gmail.com or join the development discord server with https://discord.gg/Cc32dV5 for a quicker response.
